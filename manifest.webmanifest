@@ -1,0 +1,18 @@
+{
+  "name": "Chrono Duel: Tactical Pre-Programmed Hero Arena",
+  "short_name": "Chrono Duel",
+  "description": "Pre-program your hero's repeating tactical move sequence and battle against CPU or a local friend in Best-of-3 arena duels.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060a14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

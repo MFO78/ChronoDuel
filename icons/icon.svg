@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Chrono Duel Emblem">
+  <rect width="512" height="512" rx="96" fill="#060a14"/>
+  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="10"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#a78bfa" stroke-width="12" stroke-dasharray="28 24"/>
+  <path d="M256 64L422 160V352L256 448L90 352V160L256 64Z" fill="#0b1222" stroke="#22d3ee" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M204 188L340 256L204 324V188Z" fill="#fbbf24"/>
+</svg>
